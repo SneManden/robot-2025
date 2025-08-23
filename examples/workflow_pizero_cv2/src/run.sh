@@ -2,4 +2,4 @@
 
 cd "$(dirname "$0")"
 
-./example.py
+python find_line.py
