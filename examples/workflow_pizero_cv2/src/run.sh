@@ -2,4 +2,4 @@
 
 cd "$(dirname "$0")"
 
-python find_line.py
+python motor_control.py
